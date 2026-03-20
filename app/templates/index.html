@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+
+{% block title %}Welcome - ProductHub{% endblock %}
+
+{% block content %}
+<section class="hero-section">
+    <h1>Manage Your Products Seamlessly</h1>
+    <p>A simple yet powerful MVC application built with Python Flask, Jinja2, and PostgreSQL.</p>
+    <div class="hero-actions">
+        <a href="{{ url_for('product.list_products') }}" class="btn-primary">Get Started</a>
+    </div>
+</section>
+
+<section class="features">
+    <div class="feature">
+        <h3>MVC Pattern</h3>
+        <p>Clean codebase with separated Models, Views (Templates), and Controllers.</p>
+    </div>
+    <div class="feature">
+        <h3>Jinja2 Powered</h3>
+        <p>Flexible and extensible templating engine for dynamic content delivery.</p>
+    </div>
+    <div class="feature">
+        <h3>PostgreSQL Integration</h3>
+        <p>Reliable data persistence for your product catalog.</p>
+    </div>
+    <div class="feature">
+        <h3>Dockerized Environment</h3>
+        <p>Effortlessly deploy and run your application anywhere.</p>
+    </div>
+</section>
+{% endblock %}
